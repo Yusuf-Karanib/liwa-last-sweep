@@ -14,7 +14,7 @@ The [festival visitor guide](https://liwainternationalfestival.ae/en/plan-your-v
 
 The walkthrough shows the software in a simulated campsite. The image is an AI-generated illustration. The summary records the user’s choices. It cannot verify the ground is clean.
 
-Two people outside the team need to use the guide themselves. The [test sheet](TESTING.md) explains how to record results and compare items left behind in a separate exercise. Human results and environmental impact are pending.
+Two people outside the team tried the working guide and gave feedback. The next question is whether the prompts help campers leave fewer items behind. The [test sheet](TESTING.md) describes how to compare a normal pack-up reminder with the guide in a separate indoor exercise. Litter reduction has yet to be measured.
 
 ## Run and verify
 
