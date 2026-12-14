@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f1">
+  <meta name="description" content="Packing up in Tal Moreeb, Liwa? Check three spots for litter before leaving your campsite.">
+  <title>Liwa Last Sweep · Campsite guide</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="guide.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><img src="mark.svg" alt="" width="48" height="44">Liwa Last Sweep</div>
+    <button class="reset" type="button" id="reset">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10a8.5 8.5 0 1 1 1.9 7.7M3.5 4v6H10"/></svg>
+      Reset
+    </button>
+  </header>
+
+  <main>
+    <figure class="scene">
+      <img src="assets/camp.webp" width="1774" height="887" alt="" id="camp">
+      <figcaption>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5.6-8 12-8 12S4 15.6 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+        Tal Moreeb, Liwa
+      </figcaption>
+    </figure>
+
+    <div class="guide">
+      <section id="step" aria-labelledby="heading">
+        <div class="route" aria-hidden="true">
+          <span class="stop current">
+            <svg viewBox="0 0 32 32">
+              <path d="m7 6 2 11h14l2-11H7ZM6 14l2 5h16l2-5M9 19l14 8M23 19 9 27M7 27h4M21 27h4M4 14h6M22 14h6"/>
+            </svg>
+          </span>
+          <span class="stop">
+            <svg viewBox="0 0 32 32">
+              <path d="M14 5 27 26H5L18 5M11 26l5-8 5 8M3 26h26"/>
+            </svg>
+          </span>
+          <span class="stop">
+            <svg viewBox="0 0 32 32">
+              <circle cx="21.5" cy="9.5" r="3.5"/>
+              <path d="M3 20c6-1 8-7 13-5 4 1 6 6 13 6M3 26c11 0 11-8 26-10M15 26h14"/>
+            </svg>
+          </span>
+        </div>
+        <div class="eyebrow" id="counter">Step 1 of 3</div>
+        <h1 id="heading" tabindex="-1" aria-describedby="instruction">Chairs &amp; mats</h1>
+        <p id="instruction">As you pack up, lift each chair and mat. Pick up any bottle caps, wrappers or ties left underneath.</p>
+        <div class="actions">
+          <button class="primary" type="button" id="check">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
+            Area checked
+          </button>
+          <div class="navigation">
+            <button type="button" id="back" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 5-7 7 7 7M5 12h15"/></svg>
+              Back
+            </button>
+            <button type="button" id="skip">
+              Couldn’t check
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 5 7 7-7 7M19 12H4"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="review" aria-labelledby="total" hidden>
+        <div class="eyebrow">Your last sweep</div>
+        <h1 id="total" tabindex="-1" aria-describedby="advice"></h1>
+        <p id="advice"></p>
+        <ul id="results"></ul>
+        <p class="disposal">Bag your litter. Use a designated bin or take it with you.</p>
+        <button class="primary" type="button" id="again">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10a8.5 8.5 0 1 1 1.9 7.7M3.5 4v6H10"/></svg>
+          Start a new sweep
+        </button>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="confirm" aria-labelledby="question" aria-describedby="explanation">
+    <h2 id="question">Reset this sweep?</h2>
+    <p id="explanation">This clears your answers and returns you to the first area.</p>
+    <form method="dialog">
+      <button value="cancel" autofocus>Cancel</button>
+      <button class="primary" value="reset">Reset</button>
+    </form>
+  </dialog>
+  <noscript>Turn on JavaScript to mark areas. Check under your chairs and mats, along the tent pegs and around the pitch edge. Bag your litter and use a bin or take it with you.</noscript>
+</body>
+</html>
