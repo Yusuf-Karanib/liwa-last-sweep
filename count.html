@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f1">
+  <title>Pitch count · Liwa Last Sweep</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="count.css">
+  <script src="count.js" defer></script>
+</head>
+<body class="observer">
+  <header class="masthead">
+    <a class="brand" href="./" aria-label="Liwa Last Sweep guide"><img src="mark.svg" alt="" width="48" height="44">Liwa Last Sweep</a>
+    <a class="kit" href="field-kit.pdf" target="_blank" rel="noopener">Sheet &amp; tags <span>PDF</span></a>
+  </header>
+  <main>
+    <div class="intro">
+      <div class="eyebrow">Observer tools</div>
+      <h1>Pitch count</h1>
+      <p>Count what’s left after a group packs up, before anyone cleans. Use the same area and search time for each pitch.</p>
+      <details>
+        <summary>How to count fairly</summary>
+        <p>Use only empty, accessible pitches that crews haven’t cleaned. Leave occupied or uncertain pitches out. Count each visible object once. Keep tied bags closed and count each as one. Count one food pile as one item.</p>
+        <p>Count every group offered a tag, even if nobody read it. After pack-up, ask whether they read it without a prompt. Use “Unknown” if nobody answers. Choose indoor simulation for practice runs with clean props.</p>
+      </details>
+    </div>
+    <noscript>Use the printable sheet above, or enable JavaScript for the counter.</noscript>
+    <section class="entry" aria-label="Record one pitch" hidden>
+      <form id="tally" autocomplete="off">
+        <div class="field-pair">
+          <label>Setting
+            <select id="setting" required>
+              <option value="">Choose setting</option>
+              <option value="field">Tal Moreeb</option>
+              <option value="simulation">Indoor simulation</option>
+            </select>
+          </label>
+          <label>Group
+            <select id="group" required>
+              <option value="">Choose group</option>
+              <option value="O">Observation only</option>
+              <option value="R">Usual reminder</option>
+              <option value="T">Bag tag offered</option>
+              <option value="G">Phone guide</option>
+            </select>
+          </label>
+        </div>
+        <label id="tag-question" hidden>Read the tag without prompting?
+          <select id="noticed">
+            <option value="">Choose an answer</option>
+            <option value="Y">Yes</option>
+            <option value="N">No</option>
+            <option value="?">Unknown</option>
+          </select>
+        </label>
+        <div class="count-heading">
+          <h2 id="pitch" tabindex="-1">New pitch</h2>
+          <output id="sum" aria-live="polite">0 items</output>
+        </div>
+        <div id="categories"></div>
+        <label class="time">Observer search time (seconds)
+          <input id="seconds" type="number" inputmode="numeric" min="1" max="3600" step="1" required placeholder="sec">
+        </label>
+        <button class="primary" id="save" type="submit">Save pitch</button>
+        <button id="cancel" type="button" hidden>Cancel edit</button>
+        <p role="status" id="feedback"></p>
+      </form>
+    </section>
+    <section class="log" aria-labelledby="log-title" hidden>
+      <h2 id="log-title">Saved pitches</h2>
+      <p id="storage">Saved in this tab only. Download your counts before closing it.</p>
+      <div id="breakdown"></div>
+      <div id="history"></div>
+      <div class="log-actions">
+        <button id="download" type="button" disabled>Download CSV</button>
+        <button id="clear" type="button" disabled>Clear sheet</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

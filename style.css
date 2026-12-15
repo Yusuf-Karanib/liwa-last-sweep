@@ -148,6 +148,16 @@ p { color: #49564d; margin: 0; font-size: clamp(1.12rem, 1.55vw, 1.29rem); line-
 .primary svg { stroke-width: 2.3; }
 .navigation { margin-top: 0.85rem; }
 .navigation button { min-height: 48px; }
+.observer-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--pine);
+  text-underline-offset: 0.22em;
+}
 #total { font-size: clamp(2.5rem, 3.9vw, 3.6rem); }
 #review p { font-size: 1.06rem; }
 #results { list-style: none; padding: 0; margin: 1.4rem 0; border-top: 1px solid var(--sand); }
