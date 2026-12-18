@@ -1,0 +1,43 @@
+.evidence { max-width: 1000px; }
+.evidence a { color: var(--pine); font-weight: 700; text-underline-offset: 0.2em; }
+.evidence .brand { text-decoration: none; font-weight: 400; }
+.evidence a:focus-visible, video:focus-visible { outline: 3px solid var(--rust); outline-offset: 4px; }
+.evidence main {
+  grid-template-columns: minmax(0, 1fr) minmax(245px, 32%);
+  gap: 2.6rem 7%;
+  padding-block: 2.75rem;
+}
+.evidence h1 { font-size: clamp(2.7rem, 5.3vw, 4.6rem); }
+.evidence h2 { font-size: clamp(2rem, 3.4vw, 2.8rem); margin-top: 0; }
+.evidence .lead { font-size: 1.18rem; }
+.evidence p, .evidence li, dd { font-size: 1.05rem; line-height: 1.6; }
+.evidence p + p { margin-top: 0.85rem; }
+ol { padding-left: 1.4rem; margin-block: 1.5rem; }
+li { padding-left: 0.4rem; margin-bottom: 0.65rem; }
+li::marker, dt { font-weight: 800; color: var(--rust); }
+video { display: block; width: 100%; height: auto; border-radius: 16px; background: var(--ink); }
+#demo-note { margin-top: 0.8rem; font-size: 0.92rem; }
+.jump { display: none; }
+#demo { scroll-margin-top: 1rem; }
+.evidence summary { cursor: pointer; padding-block: 0.75rem; font-weight: 700; }
+.evidence details p { font-size: 0.96rem; }
+.links, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.5rem; }
+.links { margin-top: 1.25rem; }
+.links a { padding-block: 0.75rem; }
+.links .print { color: white; background: var(--pine); padding-inline: 1.2rem; border-radius: 0.75rem; text-decoration: none; }
+.evidence section, footer { border-top: 1px solid var(--sand); padding-top: 2.25rem; }
+.evidence section { grid-column: 1 / -1; }
+.evidence section p { max-width: 78ch; }
+dl { display: grid; grid-template-columns: 10rem 1fr; gap: 1rem; margin-bottom: 0; }
+dd { margin: 0; }
+footer { justify-content: space-between; padding-block: 1.5rem; }
+@media (max-width: 730px) {
+  .jump { display: inline-block; padding-block: 0.8rem; }
+  .evidence ol { margin-top: 0.5rem; }
+  .evidence main { padding-top: 1.25rem; }
+  .evidence aside { max-width: 295px; margin: 2rem auto; }
+  .evidence section { margin-top: 2rem; padding-top: 1.6rem; }
+  .evidence .masthead { font-size: 0.9rem; }
+  dl { display: block; }
+  dt { margin: 1.15rem 0 0.3rem; }
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f1">
+  <meta name="description" content="Watch the bag tag, campsite guide and litter count in action. See what two testers tried and how to compare pack-ups at Tal Moreeb.">
+  <title>Demo and evidence · Liwa Last Sweep</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="evidence.css">
+</head>
+<body class="evidence">
+  <header class="masthead">
+    <a class="brand" href="index.html"><img src="mark.svg" alt="" width="48" height="44">Liwa Last Sweep</a>
+    <a href="index.html">Try the guide</a>
+  </header>
+  <main>
+    <article>
+      <div class="eyebrow">Tal Moreeb, Liwa · Environment</div>
+      <h1>Start at the bag roll.</h1>
+      <p class="lead">When the chairs come up, it’s easy to miss what’s underneath. I made a reusable tag for the person packing up a group campsite. It reminds them to take the whole bag away and check three places for scraps.</p>
+      <a class="jump" href="#demo">Watch the 44-second demo ↓</a>
+      <ol>
+        <li><strong>Clip the tag to the roll.</strong> Read it on paper or scan the QR code for the phone guide.</li>
+        <li><strong>Check under chairs and mats, along tent ropes and around the edge.</strong> The guide keeps skipped areas visible. Tie the bag shut and put it in a designated bin or take it home.</li>
+        <li><strong>Count what remains.</strong> An observer can check the empty pitch before the cleanup crew arrives, including pitches with zero items.</li>
+      </ol>
+      <div class="links">
+        <a class="print" href="field-kit.pdf">Print six tags &amp; tally sheet</a>
+        <a href="count.html">Open the counter</a>
+      </div>
+    </article>
+    <aside aria-label="Video demonstration">
+      <video id="demo" controls playsinline preload="metadata" muted width="900" height="1800" aria-label="Silent bag tag, guide and counter demonstration" aria-describedby="demo-note">
+        <source src="demo.mp4" type="video/mp4">
+      </video>
+      <p id="demo-note"><a href="demo.mp4">Watch the demo</a> · Silent walkthrough with an AI illustration and example counts.</p>
+      <details>
+        <summary>Read the walkthrough</summary>
+        <p>A tag clips to a bag roll. The camper opens the guide, checks the chairs and skips the tent. After checking the edge, the screen shows two of three areas checked. The camper returns to the tent and completes the sweep.</p>
+        <p>In the indoor simulation, an observer selects “Bag tag offered” and “Unknown” for whether it was read. They enter one cap, one piece of cord and a 60-second search. The exported row shows two items. These are example inputs.</p>
+      </details>
+    </aside>
+    <section>
+      <h2>What I tested</h2>
+      <dl>
+        <dt>Two people</dt>
+        <dd>Two relatives tried the phone guide themselves. One thought the simple checklist could be useful beyond camping. The other thought it would help people who forget things. I then added a tag so the first reminder is visible even if the phone is packed.</dd>
+        <dt>Software checks</dt>
+        <dd>All eight ways to check or skip the three areas gave the expected total. The demo revisits the skipped tent. In a separate counter test, two example entries of zero and one item averaged 0.5. Both stayed in the simulation export.</dd>
+        <dt>Still to measure</dt>
+        <dd>Do campers read the tag unprompted? Do they leave fewer items? I have no field counts or completed indoor comparisons yet. A checkmark records a choice. It cannot tell whether the ground is clean.</dd>
+      </dl>
+    </section>
+    <section>
+      <h2>Why these items matter</h2>
+      <p>In the UAE, <a href="https://www.sciencedirect.com/science/article/pii/S0140196320302731">researchers linked fatal blockages in camels to swallowed bags and rope</a>. A <a href="https://www.mdpi.com/2071-1050/18/12/6074">study in Al Ain</a> also documented discarded plastic bottle tops on land. Neither study measured what people leave at Tal Moreeb.</p>
+      <p>Liwa’s previous festival welcomed <a href="https://www.mediaoffice.abudhabi/en/arts-culture/liwa-international-festival-2026-liwa-2026-highlights-al-dhafra-region-as-leading-winter-tourism-destination-in-abu-dhabi/">over 700,000 visitors across the festival</a>. For this season <a href="https://www.wam.ae/en/article/c3ojsv8-tadweer-group-joins-liwa-festival-national-unity">Tadweer announced 2,424 bins and skips</a>. My question is what people overlook before they reach a bin.</p>
+    </section>
+    <section>
+      <h2>Would a reminder help?</h2>
+      <p>At <a href="https://www.sciencedirect.com/science/article/pii/S2213078025000763">six Norwegian campsites</a>, researchers counted 59% less litter during periods with signs than during the control period. In <a href="https://www.usgs.gov/publications/leave-no-trace-communication-effectiveness-based-assessments-resource-conditions">a Maryland study</a>, a conversation helped with litter while posters and brochures alone did not. The effect of this bag tag is still unknown.</p>
+      <p>My field plan compares similar pitches given the same reminder. A coin toss decides who also gets a tag. The observer counts for 60 seconds, recording whole bags separately. A second, indoor test uses clean paper to compare the phone guide with a spoken reminder.</p>
+      <div class="links">
+        <a href="pack-up-test.pdf">Print the test sheets</a>
+        <a href="https://github.com/Yusuf-Karanib/liwa-last-sweep/blob/main/TESTING.md">Read the test plan</a>
+      </div>
+    </section>
+  </main>
+  <footer>Yusuf Karanib · Tatweer Edition 2 · Track 1 <a href="https://github.com/Yusuf-Karanib/liwa-last-sweep">Source code on GitHub</a></footer>
+</body>
+</html>

@@ -1,28 +1,41 @@
 # Liwa Last Sweep
 
-[Open the guide](https://yusuf-karanib.github.io/liwa-last-sweep/) · [Watch the 30-second demonstration](demo.mp4)
-
-[Record a pitch count](https://yusuf-karanib.github.io/liwa-last-sweep/count.html) · [Print the tally sheet and six bag tags](field-kit.pdf)
-
 **Tatweer Hackathon Edition 2 · Track 1 Environment · Tal Moreeb, Liwa, Al Dhafra, UAE**
 
-When a group packs up camp, small items can stay hidden under gear or blow to the edge of the pitch. This guide asks the person packing to check three places. It aims to keep loose litter off the sand. The group uses its usual bags and disposal points.
+Clip a reusable tag to the rubbish bag roll. When a group packs up, the person who takes a bag sees where to look for loose litter and what to do with the whole bag. The printed reminder works with the phone packed away. Its QR code opens a three-step guide.
+
+[Watch the demo and see the evidence](https://yusuf-karanib.github.io/liwa-last-sweep/evidence.html) · [Play the MP4](demo.mp4) · [Try the guide](https://yusuf-karanib.github.io/liwa-last-sweep/)
+
+[Print six tags and a tally](field-kit.pdf) · [Count litter](https://yusuf-karanib.github.io/liwa-last-sweep/count.html) · [Print the test sheets](pack-up-test.pdf)
+
+## What I want to protect
+
+I want to keep discarded bags and loose plastic off the desert ground where animals can eat them. [UAE researchers found bags and rope in fatal blockages in camels](https://www.sciencedirect.com/science/article/pii/S0140196320302731). [A separate study in Al Ain documented plastic bottle tops on land](https://www.mdpi.com/2071-1050/18/12/6074). The studies give a reason to check for these items. Their frequency at Tal Moreeb is unknown.
+
+The [festival visitor guide](https://liwainternationalfestival.ae/en/plan-your-visit) already asks campers to avoid litter. [Tadweer provides waste collection and outreach](https://www.wam.ae/en/article/c3ojsv8-tadweer-group-joins-liwa-festival-national-unity). My independent project targets the moment when lifting a chair exposes a wrapper, pulling a peg reveals a tie or wind carries a bag to the pitch edge.
+
+## How to use it
 
 Open the guide when the chairs come up. Choose **Area checked** after looking, or **Couldn’t check** to leave an area open. Review the three results before leaving. Use **Back** to correct an answer or tap an area on the summary to revisit it. **Reset** starts over.
 
-The [festival visitor guide](https://liwainternationalfestival.ae/en/plan-your-visit) asks campers to avoid litter. [Tadweer provides waste collection and outreach](https://www.wam.ae/en/article/c3ojsv8-tadweer-group-joins-liwa-festival-national-unity). This independent project addresses the moment before departure.
+Tie the bag shut. Use a designated bin or take it home. Take the tag home for reuse. Load the page while connected and it keeps working in the open tab if signal drops.
 
 ## Evidence
 
-The walkthrough shows the software in a simulated campsite. The image is an AI-generated illustration. The summary records the user’s choices. It cannot verify the ground is clean.
+| Evidence | What it supports |
+| --- | --- |
+| Tried by two people | Two relatives outside the project each tried the guide. One thought the simple checklist could help in other settings. The other saw value for people who forget things. These are paraphrases of feedback on the original guide. |
+| Verified in the browser | All eight checked/skipped combinations produced the expected totals. A skipped spot can be revisited. A checkmark records the camper’s choice. |
+| Simulated | The demo uses an AI campsite illustration and example counts. A separate software check saved zero and one item in the same group and confirmed a mean of 0.5 and two exported rows. |
+| Still to measure | Whether people read a physical tag, which items remain on empty pitches and whether the guide or tag reduces what people leave behind. |
 
-Two people outside the team tried the working guide and gave feedback. The next question is whether the prompts help campers leave fewer items behind. The [test sheet](TESTING.md) describes how to compare a normal pack-up reminder with the guide in a separate indoor exercise. Litter reduction has yet to be measured.
+### Would a prompt change behaviour?
 
-## From a bag roll to a count
+[A study at six Norwegian campsites](https://www.sciencedirect.com/science/article/pii/S2213078025000763) recorded 59% less litter during periods with signs than during a control period. In [a Maryland campsite study](https://www.usgs.gov/publications/leave-no-trace-communication-effectiveness-based-assessments-resource-conditions), direct conversation helped with litter while printed information alone did not. I cannot transfer either result to Liwa. My [test plan](TESTING.md) compares the tag with a usual reminder outdoors and tests the phone guide separately using indoor pack-ups. The fixed indoor layouts include two scraps outside the suggested areas to check whether people overlook other ground.
 
-Clip a reminder to the bag roll before packing. It tells campers to tie the bag, put it in a designated bin or take it away, and look in three places. Its QR code opens the guide. Take the tag home for reuse.
+## How to record a count
 
-An observer can count litter on an empty pitch after pack-up and before a cleanup crew arrives. Use the paper sheet or open **Observer tools**. Choose Tal Moreeb or indoor simulation, select the group, count each item once and enter how many seconds you spent looking. Save even clean pitches. For a tagged group, ask if they read the tag without prompting after they finish. Keep the group in the tag results regardless of the answer.
+An observer can count litter on an empty pitch after pack-up and before a cleanup crew arrives. Use the paper sheet or open **Count & print tags**. Choose Tal Moreeb or indoor simulation, select the group, count each item once and enter how many seconds you spent looking. Save even clean pitches. For a tagged group, ask if they read the tag without prompting after they finish. Keep the group in the tag results regardless of the answer.
 
 The tool shows group totals, category counts and items per pitch. Select a saved row to correct it. Download a CSV for each setting before closing the tab. Reopen the same setting in that tab to see its saved rows. Avoid counting one pitch on both paper and phone. See the [field protocol](TESTING.md#observing-the-ground-at-tal-moreeb) for comparison limits.
 

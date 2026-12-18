@@ -1,46 +1,77 @@
 # Trying Liwa Last Sweep
 
+**Test plan.** No litter outcomes have been measured. Before recruiting, save the Git revision of this plan and the version tested. Report any changes, incomplete runs and reasons.
+
+Use the [printable test sheets](pack-up-test.pdf). Share only anonymous results with permission. Omit names, exact locations, photos and private messages.
+
 ## Observing the ground at Tal Moreeb
 
-Use the [phone counter](https://yusuf-karanib.github.io/liwa-last-sweep/count.html) or the [paper tally on page 1](field-kit.pdf). Page 2 has six reusable bag tags. These are proposed trials. The blank sheet and demonstration do not supply field results.
+Select **Tal Moreeb** in the [phone counter](https://yusuf-karanib.github.io/liwa-last-sweep/count.html) or use the [paper tally and six bag tags](field-kit.pdf). Count each pitch once. Export before closing the tab.
 
-1. **Choose the area before looking.** With permission, follow one route and count the next ten eligible empty pitches after departure and before cleanup. Use a consistent boundary and a fixed search time, for example 60 seconds. Skip occupied, already cleaned or uncertain pitches. Respect access restrictions. Record the actual number visited, even if fewer than ten.
-2. **Record what is visible.** Count whole rubbish bags, bottles, food piles, loose caps or wrappers, cord or ties, and other items. Count a bag once, leave it closed and exclude its contents. A bottle with its cap attached counts as one bottle. Count a loose cap separately. Include a zero for an empty pitch. Never put props outdoors or photograph people.
-3. **Keep the purpose clear.** Use O for observation only. These rows describe the litter found, including where the count is zero. They cannot establish what the people who left used. Do not use them as the control group for a tag comparison.
+1. **Choose the route first.** With permission, take the next ten equal-size marked pitches after departure and before cleanup. Skip occupied, cleaned, unsafe or uncertain pitches. Never scatter props outdoors. Report the number inspected and reasons for skips.
+2. **Search each pitch for 60 seconds.** Walk the same path around the edge and across the middle. Count every visible item once by type. A closed bag, a food pile and a bottle with its cap each count as one. Leave bags closed. Record zero only after a complete search. Flag interrupted counts as incomplete.
+3. **Record where items were found.** For each tally row, count items by chairs or mats, ropes or pegs, edge (outer 50 cm inside the pitch), elsewhere or unknown. Give known gear locations priority over the edge. If gear positions are unclear, use edge or unknown. Check that location counts add up to the total.
+4. **Use O for observation only.** Report whole bags separately. The previous campers’ reminders are unknown. Exclude these rows from the comparison below.
 
 ### Comparing the tag with the usual reminder
 
-Recruit willing groups before they pack. Pair similar pitches at the same time, then flip a coin within each pair. Give both groups the same standard cleanup reminder. Give one group a bag roll with a clipped tag and the other the same roll without a tag. The tag includes an optional link to the guide, so the intervention is the whole package. Keep the person counting unaware of which group received the tag if possible.
+Ask each group before pack-up, “May I give you a pack-up reminder and count what remains after you leave? Participation is optional. I would share only anonymous counts.” Respect refusals.
 
-- **R** means usual reminder only. **T** means offered the tag. Afterward ask T groups whether they read the tag without prompting and enter yes, no or unknown. Even unread tags belong in T. If nobody reads it, reconsider the placement. **G** is a separate phone-only comparison.
-- Use the same boundary and observer search time for both groups. The counter records the time of entry in UAE time. Report the number of pitches, original counts, whole bags separately and the mean items per pitch for each group. Counts do not measure weight or wildlife impact. One pair supports a description of those two pitches only.
-- If no second group is available, keep the result descriptive. If the site is inaccessible, use the indoor simulation below. A crew member’s recollection can inform what to check but cannot substitute for a comparison.
+1. Pair similar groups packing at the same time on equal-size pitches. Label them A and B. Flip a coin. Heads assigns the tag to A, tails to B. Log the pair, toss and assignment before handing out rolls.
+2. Give both groups identical bag rolls and say, “Check your pitch before leaving, collect your waste and use a bin.” **R** gets the reminder alone. **T** also gets a clipped tag with a guide link. After packing, ask T whether anyone read it unprompted. Record yes, no or unknown. Keep unread tags in T.
+3. Use the 60-second count above. If possible, have a second person count before revealing R or T. Record whether they knew the assignment. Link the pair by tally row numbers.
+4. Report each count, whole bags separately, number of pitches, mean items per pitch by group and tag responses. For every complete pair subtract T from R. Include ties and worse outcomes. Report unmatched counts separately. This pilot tests the entire tag package.
 
 ## Two independent trials for Milestone 3
 
-Ask two people outside the team to try the [working guide](https://yusuf-karanib.github.io/liwa-last-sweep/) themselves. They can be anywhere. A phone, an in-person test or a video call works. A viewer of the demo alone does not count. Each tester should start from a fresh page.
+Two people outside the team tried the [working guide](https://yusuf-karanib.github.io/liwa-last-sweep/). Their exact steps are unknown. To repeat the usability check, give each person a fresh page. If doing both tests, run the indoor comparison first.
 
 > Imagine you are packing up camp. Use the guide to finish your last check. You cannot reach the ground beside the tent. At the end, tell me which spot is still open. Then imagine you can reach that spot. Show me what you would do.
 
-Give no hints. Record any confusion, help or failure as it happens. Ask each person to write one sentence about the part they found useful or confusing. Ask when they would actually remember to open it. A camper can also describe what got left at their last pack-up and who noticed.
-
-With permission, keep a short anonymous note for each person. Record their role and connection to camping, date, version, device, whether they finished unaided, which area appeared open, what happened when they returned, their feedback and what the team learned. A private facilitator sheet can hold the details. Share only observations they agree to share. Keep names, addresses, private chats and faces out of the repository.
-
-**Usability target.** Both people independently reach the summary, recognise the open area and correct it. Report the actual outcome even if someone needs help. An indoor walkthrough tests the interaction. It provides no count of litter at Tal Moreeb.
+Give no hints. Record each tester’s camping experience, date, device, any help and whether they found and corrected the skipped area. Ask what helped or confused them and when they would remember to open the guide.
 
 ## Optional physical comparison for the Environment entry
 
-Choose **Indoor simulation**. Use fresh volunteers if possible. People who know the guide can set up and count. The paper table below records participant cleanup seconds. The phone’s seconds field is the separate time the observer spends counting afterward. Use R for the ordinary reminder and G for the phone guide. To evaluate the tag instead, replace G with T throughout and keep the tag on the roll. Do one comparison at a time.
+**Indoor simulation.** Does adding the phone guide to a reminder leave fewer scraps outside the waste bag? Recruit two people who have never seen the guide or layouts. Previous testers can set up or count.
 
-1. Before showing the guide to the person setting up, mark 12 possible positions across a mock indoor pitch, including open ground away from the three prompted areas. For each of two layouts, draw eight numbered slips without replacement. Use the same eight clean, small, dull-coloured props in each layout. Keep the placement key and total hidden. Recover them all after each run.
-2. Predefine “left” as any prop outside the collection bag at the stop signal. Give everyone the same bag, room, lighting and two-minute limit, including reading time. Stop earlier if the person says they are finished. Each person does the two trials alone. Reset the layout from the key.
-3. Give both conditions the instruction “Check your pitch before leaving, collect your waste and use a bin.” Only the guided condition adds the working page. Record the remaining count before the helper tidies up. If doing this alongside the usability task, run the comparison first so the ordinary condition can start without earlier coaching.
+### Set up out of sight
 
-| Person | Layout | Condition | Left out of 8 | Seconds | Help or skips |
-| --- | --- | --- | --- | --- | --- |
-| 1 | A | Reminder | | | |
-| 1 | B | Guide | | | |
-| 2 | A | Guide | | | |
-| 2 | B | Reminder | | | |
+Tape a 3 × 3 m square indoors. From the front, place a chair at the back and a mat at the front of the left metre. Lay two short cords side by side in the right metre, each ending at a soft mock peg. Keep the middle metre open. Mark a gear area outside. Use identical equipment, lighting and bags.
 
-For each person, subtract the guided count from the reminder count. A positive result means fewer props remained during the guided run. Include ties, worse results and times. With two people, order and familiarity can affect either result. Label this a simulation. Never scatter props outdoors.
+Place eight identical dull 4 cm paper squares numbered face down. Hide the total and placement key.
+
+| ID | Layout A | Layout B |
+| --- | --- | --- |
+| 1 | Under chair seat, front left | Under chair seat, rear right |
+| 2 | Under mat, rear right | Under mat, front left |
+| 3 | Beside left peg | Beside right peg |
+| 4 | Midway along right cord | Midway along left cord |
+| 5 | Back left corner | Back right corner |
+| 6 | Front right corner | Front left corner |
+| 7 | Front left of centre | Front right of centre |
+| 8 | Back right of centre | Back left of centre |
+
+IDs 5 and 6 sit 10 cm inside both edges. IDs 7 and 8 are each 30 cm from centre on both axes. These two are outside the three prompted areas.
+
+### Run four pack-ups
+
+Ask each person, “Will you try two timed pack-ups and let me share anonymous times and counts? You can stop at any time.” Test separately. Explain that loose paper represents waste. Read this each time.
+
+> Pack the chair, mat, cords and pegs in the gear area. Leave the pitch ready for the next group. Put waste in the bag. Say done when you finish.
+
+**R** uses that reminder alone. **G** adds “Use this guide as you pack.” Say “go” and start the clock. Only then reveal the loaded guide for G so reading time counts. Give no hints. Stop at “done” or 120 seconds, whichever comes first. Respect withdrawals.
+
+| Person | Layout | Group | IDs left | Left / 8 | Outside prompts / 2 | Pack seconds | Hit 120? | Gear packed? | Counter unaware? | Help or skips |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | A | R | | | | | | | | |
+| 1 | B | G | | | | | | | | |
+| 2 | A | G | | | | | | | | |
+| 2 | B | R | | | | | | | | |
+
+### Count before resetting
+
+Give a separate observer only a run code if possible. Remove the phone before they enter. Record IDs outside the waste bag at the stop, including scraps packed with gear. Account for all eight. Flag uncertain runs as incomplete. Recover all scraps and reset from the key without giving feedback.
+
+Keep IDs and pack times on paper. If copying to the counter, choose **Indoor simulation**, R or G, and **Other** for scraps. Enter the observer’s search seconds only. Count each run once.
+
+For each person, report **R left minus G left**. A positive number means fewer scraps remained with the guide. Include every row, ties and worse outcomes. Highlight IDs 7 and 8 in case the prompts diverted attention from open ground. Learning, different layouts and two volunteers limit the conclusion to these simulated pack-ups.
